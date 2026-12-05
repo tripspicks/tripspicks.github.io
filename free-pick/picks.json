@@ -1,0 +1,78 @@
+{
+  "record": {
+    "wins": 2,
+    "losses": 4,
+    "pushes": 0,
+    "win_pct": 33.3,
+    "graded": 6
+  },
+  "picks": [
+    {
+      "date": "2026-12-04",
+      "sport": "CFB",
+      "matchup": "Texas Tech at Utah (Big 12 Championship)",
+      "start_time": "2026-12-04T20:00:00-05:00",
+      "pick": "TTU +3",
+      "result": "win",
+      "final_score": "UTAH 34, TTU 33",
+      "published_at": "2026-12-04T11:40:15.586544-05:00",
+      "graded_at": "2026-12-05T00:43:45.494165-05:00"
+    },
+    {
+      "date": "2026-12-04",
+      "sport": "NBA",
+      "matchup": "Spurs at Mavericks",
+      "start_time": "2026-12-04T21:30:00-05:00",
+      "pick": "DAL +9",
+      "result": "win",
+      "final_score": "DAL 122, SA 129",
+      "published_at": "2026-12-04T10:22:10.515548-05:00",
+      "graded_at": "2026-12-05T00:43:45.343025-05:00"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "NFL",
+      "matchup": "Kansas City Chiefs at Los Angeles Rams",
+      "start_time": "2026-12-03T20:15:00-05:00",
+      "pick": "LAR ML (-109)",
+      "result": "loss",
+      "final_score": "LAR 10, KC 17",
+      "published_at": "2026-12-03T18:18:12.829993-05:00",
+      "graded_at": "2026-12-04T05:52:50.526272-05:00"
+    },
+    {
+      "date": "2026-12-03",
+      "sport": "CBB",
+      "matchup": "W Illinois at Indiana",
+      "start_time": "2026-12-03T18:00:00-05:00",
+      "pick": "IU -36",
+      "result": "loss",
+      "final_score": "IU 88, WIU 57",
+      "published_at": "2026-12-03T11:49:19.556363-05:00",
+      "graded_at": "2026-12-03T20:23:40.411453-05:00"
+    },
+    {
+      "date": "2026-12-02",
+      "sport": "CBB",
+      "matchup": "No. 24 Alabama at No. 20 Miami",
+      "start_time": "2026-12-02T21:15:00-05:00",
+      "pick": "ALA +6.5",
+      "result": "loss",
+      "final_score": "MIA 101, ALA 68",
+      "published_at": "2026-12-02T10:18:39.406874-05:00",
+      "graded_at": "2026-12-03T05:53:36.403226-05:00"
+    },
+    {
+      "date": "2026-12-01",
+      "sport": "CBB",
+      "matchup": "No. 13 Duke at No. 3 Florida",
+      "start_time": "2026-12-01T21:30:00-05:00",
+      "pick": "FLA -3.5",
+      "result": "loss",
+      "final_score": "FLA 63, DUKE 74",
+      "published_at": "2026-12-01T21:00:00.676920-05:00",
+      "graded_at": "2026-12-01T23:45:42.224393-05:00"
+    }
+  ],
+  "updated_at": "2026-12-05T13:42:44.069034-05:00"
+}
