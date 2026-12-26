@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Welcome — TRIPS PICKS</title><meta name="description" content="Welcome to TRIPS PICKS — how your membership works."><meta name="theme-color" content="#05150E">
+<meta property="og:title" content="Welcome — TRIPS PICKS"><meta property="og:description" content="Welcome to TRIPS PICKS — how your membership works."><meta property="og:image" content="../img/og.jpg">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/logo.png"><link rel="preload" href="../fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css"></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/logo.png" alt="TRIPS PICKS logo" width="40" height="40">TRIPS PICKS</a>
+<nav class="links"><a href="../free-pick/">Free Pick</a><a href="../membership/">Membership</a><a href="../free-pick/#record">Record</a><a href="../index.html#method">Method</a><a href="../index.html#follow">Follow</a></nav><a class="btn btn-lime btn-sm" href="../membership/">Join</a></div></header>
+<main><section class="page-head"><div class="wrap" style="max-width:760px"><div class="kicker">Welcome to TRIPS PICKS</div>
+<h2>You're <em>in.</em></h2><p class="sublede">Your membership is active. Here's how it works:</p>
+<div class="grid" style="margin-top:20px">
+<div class="card"><div class="n">01</div><h3>Open Whop</h3><p>Go to whop.com (or the Whop app) and log in with the email you used at checkout. TRIPS PICKS is in your memberships.</p></div>
+<div class="card"><div class="n">02</div><h3>Your Picks feed</h3><p>Your tier's picks are posted in its <b>Picks</b> feed before the games — with the line, the key numbers, our reasoning and the risk. Turn on Whop notifications so you don't miss them.</p></div>
+<div class="card"><div class="n">03</div><h3>Chat & support</h3><p>Talk with other members in your tier's chat. Questions: DM @tripspicks.media or call (725) 360-2060.</p></div>
+<div class="card"><div class="n">04</div><h3>Full transparency</h3><p>Every pick is logged with its result — wins and losses — and our public record is on the Free Pick page.</p></div></div>
+<p class="sublede" style="margin-top:22px;font-size:14px">Renews automatically until you cancel — cancel anytime in one step at whop.com → Memberships. Predictions are analysis, not guarantees. 21+ · Gambling problem? Call 1-800-GAMBLER.</p>
+<div class="cta-row"><a class="btn btn-lime" href="https://whop.com/hub/">Open Whop</a><a class="btn btn-ghost" href="../free-pick/">See the record</a></div></div></section></main>
+<footer><div class="wrap"><p class="rg">21+ · For entertainment only · Gambling problem? Call 1-800-GAMBLER</p>
+<p>Contact: <a href="tel:+17253602060">(725) 360-2060</a> · Instagram DM <a href="https://www.instagram.com/tripspicks.media/">@tripspicks.media</a> · <a href="https://linktr.ee/tripspicks.media">All links</a></p>
+<p><a href="../terms/">Terms, renewal &amp; refund policy</a> · <a href="../terms/#privacy">Privacy</a></p>
+<p class="fine">TRIPS PICKS publishes sports analysis and opinion. Predictions are never certain and nothing here is financial advice.
+Every statistic is sourced from official league data or published closing lines. Background imagery is AI-generated.
+© 2026 TRIPS PICKS — The Numbers Behind the Picks.</p></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+document.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count,dec=(n.dataset.count.split('.')[1]||'').length;let s=null;
+ const f=t=>{s=s||t;const p=Math.min((t-s)/1100,1),v=to*(1-Math.pow(1-p,3));n.textContent=v.toFixed(dec)+(n.dataset.suffix||'');if(p<1)requestAnimationFrame(f)};
+ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(f);o.disconnect()}}).observe(n)});
+</script></body></html>
